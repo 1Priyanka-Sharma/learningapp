@@ -1,0 +1,7 @@
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\learningApp.exe
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\appsettings.Development.json
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\appsettings.json
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\learningApp.dll
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\learningApp.deps.json
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\learningApp.runtimeconfig.json
+C:\Users\Narayan\Desktop\Priyanka's doc\.net App\learningApp\bin\Publish\learningApp.pdb
